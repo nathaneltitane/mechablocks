@@ -732,7 +732,7 @@ cat << MODEL-DRAWER-FOOTER ->> "${directory_modules}"/drawer.html
 						<div class="flex-cell text-center">
 
 							<div>Version // ${date_version}</div>
-							<div><text id="year"></text> - <a href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a href="https://github.com/nathaneltitane/mechablocks/issues">Submit bug reports or feature requests</a></div>
+							<div><text id="year"></text> - <a href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a href="https://github.com/nathaneltitane/mechablocks/issues">Submit bug reports or feature requests</a></div>
 
 						</div>
 

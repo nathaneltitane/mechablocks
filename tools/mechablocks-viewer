@@ -608,7 +608,10 @@ cat << 3D-MODEL-PAGE-HEADER -> "${directory_model}/index.html"
 			"isBasedOn": "${title_collection}",
 			"creator": {
 				"@type": "Person",
-				"name": "Nathanel Titane"
+				"name": "Nathanel Titane",
+				"sameAs": [
+					"https://www.linkedin.com/in/nathaneltitane"
+				]
 			}
 		}
 
