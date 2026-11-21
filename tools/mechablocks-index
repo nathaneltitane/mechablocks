@@ -364,6 +364,9 @@ SCHEMA-ITEM
 				}
 			]
 		}
+
+		</script>
+
 SCHEMA-END
 
 }
