@@ -63,7 +63,7 @@
 /* card image zoom on hover */
 
 .stack .card:hover img {
-	transform: scale(1.02);
+	transform: scale(1.01);
 }
 
 /* mode indicators - chips do the selecting */
