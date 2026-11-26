@@ -5,7 +5,7 @@
 0 // LPUB[3D] FRONT COVER PAGE /////////////////////////////////////////////////
 0
 0 !LPUB PAGE DOCUMENT_TITLE_FRONT COLOR "#666666"
-0 !LPUB PAGE DOCUMENT_TITLE_FRONT CONTENT GLOBAL "MODEL // MVF-01D SANDSTORM // FIGHTER"
+0 !LPUB PAGE DOCUMENT_TITLE_FRONT CONTENT GLOBAL "MODEL // YF-19S ALPHA ONE // FAST PACKS"
 0 !LPUB PAGE DOCUMENT_TITLE_FRONT DISPLAY GLOBAL TRUE
 0 !LPUB PAGE DOCUMENT_TITLE_FRONT FONT "Noto Sans,72,-1,0,75,0,0,0,0,0,Bold"
 0 !LPUB PAGE DOCUMENT_TITLE_FRONT MARGINS 0.2500 0.1000
@@ -19,7 +19,7 @@
 0 !LPUB PAGE DOCUMENT_AUTHOR_FRONT PLACEMENT TOP_LEFT PAGE INSIDE OFFSET 0.0000 0.0000
 
 0 !LPUB PAGE MODEL_PARTS COLOR "#666666"
-0 !LPUB PAGE MODEL_PARTS CONTENT GLOBAL "97 PIECES"
+0 !LPUB PAGE MODEL_PARTS CONTENT GLOBAL "118 PIECES"
 0 !LPUB PAGE MODEL_PARTS DISPLAY GLOBAL TRUE
 0 !LPUB PAGE MODEL_PARTS FONT "Noto Sans,72,-1,0,75,0,0,0,0,0,Bold"
 0 !LPUB PAGE MODEL_PARTS MARGINS 0.2500 0.1000
@@ -64,7 +64,7 @@
 0
 0 // LPUB[3D] PAGE PUBLICATION URL
 0 !LPUB PAGE PUBLISH_URL_BACK COLOR "#666666"
-0 !LPUB PAGE PUBLISH_URL_BACK CONTENT GLOBAL "WEB // HTTPS://LEGOLINUX.COM/MODELS/MICRO-VERITECHS/MVF-01D-SANDSTORM-FIGHTER"
+0 !LPUB PAGE PUBLISH_URL_BACK CONTENT GLOBAL "WEB // HTTPS://LEGOLINUX.COM/MODELS/VERITECHS/YF-19-ALPHA-ONE-FAST-PACKS"
 0 !LPUB PAGE PUBLISH_URL_BACK DISPLAY GLOBAL TRUE
 0 !LPUB PAGE PUBLISH_URL_BACK FONT "Noto Sans,18,-1,0,75,0,0,0,0,0,Bold"
 0 !LPUB PAGE PUBLISH_URL_BACK PLACEMENT GLOBAL CENTER PAGE INSIDE OFFSET 0.0000 -0.0250
@@ -239,204 +239,175 @@
 0
 0 NOFILE
 0 FILE 00-model.ldr
+0 Name: 00-model.ldr
 0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 01-cockpit.ldr
+1 0 -148 32 220 0 1 0 1 0 0 0 0 -1 25-01-fast-pack-shin.ldr
 0 STEP
-1 0 -20 2 50 0 1 0 -1 0 0 0 0 1 03-01-side.ldr
+1 0 148 32 180 0 -1 0 1 0 0 0 0 1 25-02-fast-pack-shin.ldr
 0 STEP
-1 0 0 22 38 1 0 0 0 0 -1 0 1 0 04-waist.ldr
+1 0 -60 -102 244 1 0 0 0 -1 0 0 0 -1 26-01-fast-pack-shoulder.ldr
 0 STEP
-1 0 0 -2.593 79.568 1 0 0 0 0.991445 -0.130526 0 0.130526 0.991445 05-head.ldr
-0 STEP
-1 0 20 2 50 0 -1 0 1 0 0 0 0 1 03-02-side.ldr
-0 STEP
-1 0 -41.636 -22.168 70 0.984808 0 -0.173648 0.173648 0 0.984808 0 -1 0 09-shoulder.ldr
-0 STEP
-1 0 -41.287 -24.137 114 -0.984808 -0.173648 0 -0.173648 0.984808 0 0 0 -1 10-arm.ldr
-0 STEP
-1 0 41.636 -22.168 70 -0.984808 0 -0.173648 0.173648 0 -0.984808 0 -1 0 09-shoulder.ldr
-0 STEP
-1 0 41.287 -24.137 114 -0.984808 0.173648 0 0.173648 0.984808 0 0 0 -1 10-arm.ldr
-0 STEP
-1 0 -24 0 110 1 0 0 0 1 0 0 0 1 11-01-binder.ldr
-0 STEP
-1 0 24 0 110 1 0 0 0 1 0 0 0 1 11-02-binder.ldr
-0 STEP
+1 0 60 -102 244 1 0 0 0 -1 0 0 0 -1 26-02-fast-pack-shoulder.ldr
 0 NOFILE
-0 FILE 01-cockpit.ldr
+0 FILE 25-01-fast-pack-shin.ldr
+0 Name: 25-01-fast-pack-shin.ldr
 0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 8 -10 0 0 1 0 1 0 -1 0 0 60478.dat
+1 0 0 0 -60 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 -20 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 20 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 60 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 100 1 0 0 0 1 0 0 0 1 11203.dat
 0 STEP
-1 40 0 0 -20 1 0 0 0 1 0 0 0 1 3024.dat
+1 0 -10 -8 20 0 0 -1 0 1 0 1 0 0 3666.dat
+1 0 -10 -8 110 0 0 1 0 1 0 -1 0 0 2420.dat
+1 0 -10 -8 -70 1 0 0 0 1 0 0 0 1 2420.dat
 0 STEP
-1 0 0 0 0 -1 0 0 0 1 0 0 0 -1 4081b.dat
-1 71 -12 2 20 0 1 0 -1 0 0 0 0 1 4073.dat
-1 71 12 2 20 0 -1 0 -1 0 0 0 0 -1 4073.dat
+1 0 -10 -16 20 0 0 -1 0 1 0 1 0 0 3460.dat
+1 0 -10 -24 90 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 70 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 50 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 30 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 10 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -10 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -30 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -50 0 0 1 0 1 0 -1 0 0 28192.dat
 0 STEP
-1 28 0 -8 -20 0 0 1 0 1 0 -1 0 0 63864.dat
+1 0 10 -24 90 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 70 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 50 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 30 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 10 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -10 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -30 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -50 0 0 -1 0 1 0 1 0 0 4070.dat
 0 STEP
-1 0 0 8 -70 1 0 0 0 1 0 0 0 1 02-nose.ldr
+1 0 0 -24 130 -1 0 0 0 1 0 0 0 -1 64225.dat
+1 0 0 0 140 -1 0 0 0 1 0 0 0 -1 48183.dat
+0 STEP
+1 0 0 -24 -90 1 0 0 0 1 0 0 0 1 64225.dat
+1 0 0 0 -100 1 0 0 0 1 0 0 0 1 48183.dat
+0 STEP
+1 0 0 -32 20 0 0 -1 0 1 0 1 0 0 3795.dat
+1 0 0 -24 80 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 0 0 -24 -40 1 0 0 0 1 0 0 0 1 15068.dat
+0 STEP
+1 0 0 -40 0 1 0 0 0 1 0 0 0 1 35787.dat
+1 0 0 -40 0 -1 0 0 0 1 0 0 0 -1 35787.dat
+1 0 0 -40 40 1 0 0 0 1 0 0 0 1 35787.dat
+1 0 0 -40 40 -1 0 0 0 1 0 0 0 -1 35787.dat
+0 STEP
+1 25 24 -14 60 0 -1 0 0 0 -1 1 0 0 3710.dat
+1 0 24 -14 80 0 -1 0 0 0 1 -1 0 0 85984.dat
+1 0 24 -14 40 0 -1 0 0 0 1 -1 0 0 85984.dat
+1 0 16 -14 0 0 -1 0 0 0 -1 1 0 0 85984.dat
+1 0 16 -14 -40 0 -1 0 0 0 -1 1 0 0 85984.dat
+0 STEP
+1 0 -30 0 -20 0 0 1 0 1 0 -1 0 0 3004.dat
 0 NOFILE
-0 FILE 02-nose.ldr
+0 FILE 25-02-fast-pack-shin.ldr
+0 Name: 25-02-fast-pack-shin.ldr
 0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 0 0 -1 0 1 0 1 0 0 63868.dat
+1 0 0 0 -60 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 -20 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 20 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 60 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 0 0 100 1 0 0 0 1 0 0 0 1 11203.dat
 0 STEP
-1 28 0 -8 -10 0 0 1 0 1 0 -1 0 0 63864.dat
+1 0 -10 -8 20 0 0 -1 0 1 0 1 0 0 3666.dat
+1 0 -10 -8 110 0 0 1 0 1 0 -1 0 0 2420.dat
+1 0 -10 -8 -70 1 0 0 0 1 0 0 0 1 2420.dat
+0 STEP
+1 0 -10 -16 20 0 0 -1 0 1 0 1 0 0 3460.dat
+1 0 -10 -24 90 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 70 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 50 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 30 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 10 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -10 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -30 0 0 1 0 1 0 -1 0 0 28192.dat
+1 0 -10 -24 -50 0 0 1 0 1 0 -1 0 0 28192.dat
+0 STEP
+1 0 10 -24 90 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 70 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 50 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 30 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 10 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -10 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -30 0 0 -1 0 1 0 1 0 0 4070.dat
+1 0 10 -24 -50 0 0 -1 0 1 0 1 0 0 4070.dat
+0 STEP
+1 0 0 -24 130 -1 0 0 0 1 0 0 0 -1 64225.dat
+1 0 0 0 140 -1 0 0 0 1 0 0 0 -1 48183.dat
+0 STEP
+1 0 0 -24 -90 1 0 0 0 1 0 0 0 1 64225.dat
+1 0 0 0 -100 1 0 0 0 1 0 0 0 1 48183.dat
+0 STEP
+1 0 0 -32 20 0 0 -1 0 1 0 1 0 0 3795.dat
+1 0 0 -24 80 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 0 0 -24 -40 1 0 0 0 1 0 0 0 1 15068.dat
+0 STEP
+1 0 0 -40 0 0 0 -1 0 1 0 1 0 0 35787.dat
+1 0 0 -40 0 0 0 1 0 1 0 -1 0 0 35787.dat
+1 0 0 -40 40 0 0 -1 0 1 0 1 0 0 35787.dat
+1 0 0 -40 40 0 0 1 0 1 0 -1 0 0 35787.dat
+0 STEP
+1 25 24 -14 -20 0 -1 0 0 0 -1 1 0 0 3710.dat
+1 0 24 -14 0 0 -1 0 0 0 1 -1 0 0 85984.dat
+1 0 24 -14 -40 0 -1 0 0 0 1 -1 0 0 85984.dat
+1 0 16 -14 80 0 -1 0 0 0 -1 1 0 0 85984.dat
+1 0 16 -14 40 0 -1 0 0 0 -1 1 0 0 85984.dat
+0 STEP
+1 0 -30 0 60 0 0 1 0 1 0 -1 0 0 3004.dat
 0 NOFILE
-0 FILE 03-01-side.ldr
+0 FILE 26-01-fast-pack-shoulder.ldr
+0 Name: 26-01-fast-pack-shoulder.ldr
 0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 0 0 -1 0 1 0 1 0 0 48336.dat
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 -10 0 -30 1 0 0 0 1 0 0 0 1 3024.dat
+1 0 10 0 -30 1 0 0 0 1 0 0 0 1 3024.dat
 0 STEP
-1 72 0 -8 10 -1 0 0 0 1 0 0 0 -1 4085d.dat
-1 72 0 8 -20 1 0 0 0 1 0 0 0 1 11477.dat
+1 0 0 -24 -30 0 0 1 0 1 0 -1 0 0 3002.dat
+1 25 0 -8 20 -1 0 0 0 1 0 0 0 -1 3022.dat
+1 0 0 -16 -70 1 0 0 0 1 0 0 0 1 32028.dat
 0 STEP
-1 19 0 -8 10 1 0 0 0 1 0 0 0 1 54200.dat
+1 0 0 -8 50 -1 0 0 0 1 0 0 0 -1 32803.dat
+1 0 0 -8 -70 1 0 0 0 1 0 0 0 1 32803.dat
+0 STEP
+1 0 -10 -16 10 0 0 1 0 1 0 -1 0 0 36840.dat
+1 0 10 -16 10 0 0 -1 0 1 0 1 0 0 36840.dat
+1 0 0 -16 40 0 0 -1 0 1 0 1 0 0 3068b.dat
+0 STEP
+1 0 10 -24 10 -1 0 0 0 1 0 0 0 -1 49668.dat
+1 0 -10 -24 10 -1 0 0 0 1 0 0 0 -1 49668.dat
+1 0 0 -16 -60 1 0 0 0 1 0 0 0 1 15068.dat
+1 0 0 -32 0 0 0 -1 0 1 0 1 0 0 3068b.dat
+0 STEP
+1 0 0 -32 -30 1 0 0 0 1 0 0 0 1 3794b.dat
+1 0 0 -40 -30 0 0 1 0 1 0 -1 0 0 2555.dat
 0 NOFILE
-0 FILE 03-02-side.ldr
+0 FILE 26-02-fast-pack-shoulder.ldr
+0 Name: 26-02-fast-pack-shoulder.ldr
 0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 0 0 1 0 1 0 -1 0 0 48336.dat
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 11203.dat
+1 0 -10 0 -30 1 0 0 0 1 0 0 0 1 3024.dat
+1 0 10 0 -30 1 0 0 0 1 0 0 0 1 3024.dat
 0 STEP
-1 72 0 -8 10 -1 0 0 0 1 0 0 0 -1 4085d.dat
-1 72 0 8 -20 1 0 0 0 1 0 0 0 1 11477.dat
+1 0 0 -24 -30 0 0 1 0 1 0 -1 0 0 3002.dat
+1 25 0 -8 20 -1 0 0 0 1 0 0 0 -1 3022.dat
+1 0 0 -16 -70 1 0 0 0 1 0 0 0 1 32028.dat
 0 STEP
-1 19 0 -8 10 1 0 0 0 1 0 0 0 1 54200.dat
-0 NOFILE
-0 FILE 04-waist.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 10.267 1.68 -1 0 0 0 0.866025 0.5 0 0.5 -0.866025 4081b.dat
-1 71 -12 2 20 0 1 0 -0.866025 0 -0.5 -0.5 0 0.866025 4073.dat
-1 71 12 2 20 0 -1 0 -0.866025 0 0.5 -0.5 0 -0.866025 4073.dat
+1 0 0 -8 50 -1 0 0 0 1 0 0 0 -1 32803.dat
+1 0 0 -8 -70 1 0 0 0 1 0 0 0 1 32803.dat
 0 STEP
-1 0 0 3.34 -2.32 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 2555.dat
+1 0 -10 -16 10 0 0 1 0 1 0 -1 0 0 36840.dat
+1 0 10 -16 10 0 0 -1 0 1 0 1 0 0 36840.dat
+1 0 0 -16 40 0 0 -1 0 1 0 1 0 0 3068b.dat
 0 STEP
-1 71 0 2.144 -12.247 0 0 1 0.866025 -0.5 0 0.5 0.866025 0 4697b.dat
+1 0 10 -24 10 -1 0 0 0 1 0 0 0 -1 49668.dat
+1 0 -10 -24 10 -1 0 0 0 1 0 0 0 -1 49668.dat
+1 0 0 -16 -60 1 0 0 0 1 0 0 0 1 15068.dat
+1 0 0 -32 0 0 0 -1 0 1 0 1 0 0 3068b.dat
 0 STEP
-1 0 -24 11.681 -9.241 1 0 0 0 -0.953717 0.300706 0 -0.300706 -0.953717 06-foreleg.ldr
-0 STEP
-1 0 24 11.681 -9.241 -1 0 0 0 -0.953717 -0.300706 0 -0.300706 0.953717 06-foreleg.ldr
-0 STEP
-1 0 -24 65.03 -15.03 1 0 0 0 0 -1 0 1 0 07-shin.ldr
-0 STEP
-1 0 0 125.03 -11.03 1 0 0 0 0 1 0 -1 0 13-gun-pod.ldr
-0 STEP
-1 0 24 65.03 -15.03 1 0 0 0 0 -1 0 1 0 07-shin.ldr
-0 NOFILE
-0 FILE 05-head.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 135 0 8 0 1 0 0 0 1 0 0 0 1 4073.dat
-0 STEP
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 4081b.dat
-1 71 -12 2 -20 0 1 0 -1 0 0 0 0 1 4073.dat
-1 71 12 2 -20 0 -1 0 -1 0 0 0 0 -1 4073.dat
-0 STEP
-1 0 0 -8 0 -1 0 0 0 1 0 0 0 -1 4081b.dat
-1 71 -12 -6 20 0 1 0 -1 0 0 0 0 1 98138.dat
-1 71 12 -6 20 0 -1 0 -1 0 0 0 0 -1 98138.dat
-0 STEP
-1 0 0 -16 -10 0 0 1 0 1 0 -1 0 0 60478.dat
-0 STEP
-1 19 0 -16 -20 1 0 0 0 1 0 0 0 1 54200.dat
-1 0 0 -24 0 1 0 0 0 1 0 0 0 1 2555.dat
-0 STEP
-1 0 0 -30 76 1 0 0 0 0 1 0 -1 0 30374.dat
-0 STEP
-1 72 0 -19.796 -41.553 0 0 1 -0.258819 -0.965926 0 0.965926 -0.258819 0 2555.dat
-1 72 0 -27.005 -45.556 1 0 0 0 -0.965926 0.258819 0 -0.258819 -0.965926 6120.dat
-0 NOFILE
-0 FILE 06-foreleg.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 72 0 0 0 0 0 -1 0 1 0 1 0 0 87087.dat
-0 STEP
-1 71 0 24 0 1 0 0 0 1 0 0 0 1 4073.dat
-1 72 0 -8 0 0 0 1 0 1 0 -1 0 0 2555.dat
-0 NOFILE
-0 FILE 07-shin.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 8 10 0 0 -1 0 1 0 1 0 0 60478.dat
-0 STEP
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 4081b.dat
-1 72 0 8 10 -1 0 0 0 1 0 0 0 -1 11477.dat
-0 STEP
-1 0 -12 2 -20 0 1 0 -1 0 0 0 0 1 4085d.dat
-1 28 -20 2 -10 0 1 0 0 0 1 1 0 0 3069b.dat
-0 STEP
-1 0 12 2 -20 0 -1 0 1 0 0 0 0 1 4085d.dat
-1 28 20 2 -10 0 -1 0 0 0 1 -1 0 0 3069b.dat
-0 STEP
-1 71 0 2 -40 0 0 1 -0.953717 -0.300706 0 0.300706 -0.953717 0 4697b.dat
-0 STEP
-1 0 0 3.213 -56.11 1 0 0 0 0.953717 0.300706 0 -0.300706 0.953717 08-foot.ldr
-0 NOFILE
-0 FILE 08-foot.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 5.893 39.677 -1 0 0 0 -0.953717 -0.300706 0 -0.300706 0.953717 61252.dat
-0 STEP
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat
-1 71 0 16 -30 1 0 0 0 1 0 0 0 1 11477.dat
-0 STEP
-1 0 0 8 -10 0 0 -1 0 1 0 1 0 0 60478.dat
-0 NOFILE
-0 FILE 09-shoulder.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 72 0 0 0 0 0 -1 0 1 0 1 0 0 87087.dat
-0 STEP
-1 0 18 10 0 0 -1 0 0 0 -1 1 0 0 2555.dat
-1 72 0 -8 0 0 0 1 0 1 0 -1 0 0 2555.dat
-0 NOFILE
-0 FILE 10-arm.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 0 0 -1 0 1 0 1 0 0 60478.dat
-1 0 0 0 -30 1 0 0 0 1 0 0 0 1 4085d.dat
-0 STEP
-1 28 0 -8 -10 0 0 1 0 1 0 -1 0 0 63864.dat
-0 NOFILE
-0 FILE 11-01-binder.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 8 0 0 0 1 0 1 0 -1 0 0 2540.dat
-1 19 -20 10 -20 -0.5 0 -0.866026 -0.866026 0 0.5 0 1 0 44676.dat
-0 STEP
-1 0 0 0 0 0 0 1 0 1 0 -1 0 0 60478.dat
-0 STEP
-1 71 0 -24 20 1 0 0 0 1 0 0 0 1 61678.dat
-0 STEP
-1 0 0 -8 30 -1 0 0 0 1 0 0 0 -1 49668.dat
-1 0 0 -16 50 -1 0 0 0 1 0 0 0 -1 49668.dat
-0 STEP
-1 0 -21.553 4.205 0 -0.965926 -0.258819 0 0.258819 -0.965926 0 0 0 1 12-01-wing.ldr
-0 NOFILE
-0 FILE 11-02-binder.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 8 0 0 0 -1 0 1 0 1 0 0 2540.dat
-1 19 20 10 -20 -0.5 0 0.866026 0.866026 0 0.5 0 1 0 44676.dat
-0 STEP
-1 0 0 0 0 0 0 1 0 1 0 -1 0 0 60478.dat
-0 STEP
-1 71 0 -24 20 1 0 0 0 1 0 0 0 1 61678.dat
-0 STEP
-1 0 0 -8 30 -1 0 0 0 1 0 0 0 -1 49668.dat
-1 0 0 -16 50 -1 0 0 0 1 0 0 0 -1 49668.dat
-0 STEP
-1 0 21.553 4.205 0 0.965926 0.258819 0 0.258819 -0.965926 0 0 0 -1 12-02-wing.ldr
-0 NOFILE
-0 FILE 12-01-wing.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat
-1 28 13.4869 8.0003 -4.252 -0.887011 0 0.461749 0 1 0 -0.461749 0 -0.887011 51739.dat
-0 NOFILE
-0 FILE 12-02-wing.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat
-1 28 13.4869 8.0003 4.256 0.887011 0 0.461749 0 1 0 -0.461749 0 0.887011 51739.dat
-0 NOFILE
-0 FILE 13-gun-pod.ldr
-0 Author: Nathanel Titane // nathanel.titane@gmail.com // All Rights Reserved
-1 0 0 26 20 -1 0 0 0 0 1 0 1 0 87617.dat
-0 STEP
-1 0 0 26 -82 -1 0 0 0 0 -1 0 -1 0 63965.dat
-0 STEP
-1 0 0 26 34 -0.707107 0 -0.707107 -0.707107 0 0.707107 0 1 0 4588.dat
-0 STEP
-1 0 0 8 0 -1 0 0 0 1 0 0 0 -1 4085d.dat
-0 STEP
-1 0 0 0 0 1 0 0 0 1 0 0 0 1 4081b.dat
+1 0 0 -32 -30 1 0 0 0 1 0 0 0 1 3794b.dat
+1 0 0 -40 -30 0 0 1 0 1 0 -1 0 0 2555.dat
 0 NOFILE
