@@ -49,7 +49,7 @@
 
 /* whole model inside the card */
 
-.stack .card img {
+.card-image {
 	border-radius: 3px 3px 3px 3px;
 
 	height: 100%;
@@ -62,7 +62,7 @@
 
 /* card image zoom on hover */
 
-.stack .card:hover img {
+.card:hover .card-image {
 	transform: scale(1.01);
 }
 

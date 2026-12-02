@@ -7,35 +7,36 @@
 
 /* product images */
 
-.product img {
+.product-image {
 	border-radius: 3px 3px 3px 3px;
 }
 
 /* card image frames */
 
-.drawer a .flex-cell,
-.product > div {
+.studworx-text,
+.model-thumbnail,
+.product-frame {
 	border-radius: 3px 3px 3px 3px;
 	overflow: visible;
 }
 
 /* card image zoom transition */
 
-.drawer a .flex-cell img,
-.product img {
+.model-image,
+.product-image {
 	border-radius: 3px 3px 3px 3px;
 	transition: transform 0.4s ease;
 }
 
 /* no baseline gap under drawer images */
 
-.drawer a .flex-cell img {
+.model-image {
 	display: block;
 }
 
 /* card image zoom on hover */
 
-.drawer a:hover .flex-cell img,
-.product:hover img {
+.drawer-link:hover .model-image,
+.product:hover .product-image {
 	transform: scale(1.01);
 }

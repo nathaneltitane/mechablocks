@@ -135,7 +135,19 @@
 
 /* number spinners hidden */
 
-input[type=number]::-webkit-inner-spin-button,
-input[type=number]::-webkit-outer-spin-button {
+:where(
+	.state,
+	.input,
+	.modal-field,
+	.modal-trap,
+	.field
+)[type=number]::-webkit-inner-spin-button,
+:where(
+	.state,
+	.input,
+	.modal-field,
+	.modal-trap,
+	.field
+)[type=number]::-webkit-outer-spin-button {
 	display: none;
 }

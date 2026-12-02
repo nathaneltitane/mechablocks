@@ -9,8 +9,8 @@ $( document ).on ( 'click', "[for='modal-contact']:not(.close):not(.background)"
 
 	var name = $( '.model-name' ).first ( ).text ( ).trim ( ).toUpperCase ( );
 
-	$( "#contact-modal form input[name='model-id']" ).val ( id );
+	$( "#contact-modal .modal-form .input[name='model-id']" ).val ( id );
 
-	$( "#contact-modal form input[name='model-name']" ).val ( name );
+	$( "#contact-modal .modal-form .input[name='model-name']" ).val ( name );
 
 } );

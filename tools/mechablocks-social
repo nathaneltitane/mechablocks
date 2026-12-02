@@ -228,7 +228,7 @@ logo_generate () {
 	then
 		[[ ${text_svg} =~ viewBox=\"([^\"]+)\" ]]
 
-		text_logo="<svg class=\"logo\" viewBox=\"${BASH_REMATCH[1]}\"><g fill=\"none\" stroke=\"${accent_card}\" stroke-width=\"${width_stroke_logo}\" stroke-linecap=\"round\">"
+		text_logo="<svg class=\"logo\" viewBox=\"${BASH_REMATCH[1]}\"><g class=\"icon-group\" fill=\"none\" stroke=\"${accent_card}\" stroke-width=\"${width_stroke_logo}\" stroke-linecap=\"round\">"
 
 		while [[ ${text_svg} == *"<path"* ]]
 		do
@@ -236,7 +236,7 @@ logo_generate () {
 
 			if [[ ${text_svg%%"/>"*} =~ [[:space:]]d=\"([^\"]+)\" ]]
 			then
-				text_logo+="<path d=\"${BASH_REMATCH[1]}\"/>"
+				text_logo+="<path class=\"icon-path\" d=\"${BASH_REMATCH[1]}\"/>"
 			fi
 		done
 
@@ -261,7 +261,7 @@ backdrop_generate () {
 	elif [[ "${backdrop_card}" = ascii:* ]]
 	then
 		text_art="$(sed -e 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g' "${backdrop_card#ascii:}")"
-		text_backdrop=$'\t\t'"<div class=\"backdrop ascii\"><pre>${text_art}</pre></div>"$'\n\n'
+		text_backdrop=$'\t\t'"<div class=\"backdrop ascii\"><pre class=\"backdrop-art\">${text_art}</pre></div>"$'\n\n'
 	else
 		text_backdrop=$'\t\t'"<div class=\"backdrop\" style=\"background-image:url('${backdrop_card}')\"></div>"$'\n\n'
 	fi
@@ -275,27 +275,27 @@ page_write () {
 	cat > "${directory_server}/${file_page}" << PAGE-SOCIAL
 <!DOCTYPE html>
 
-<html>
+<html class="page">
 
-	<head>
+	<head class="page-head">
 
 		<!-- character set -->
 
-		<meta charset="utf-8">
+		<meta class="meta-charset" charset="utf-8">
 
 		<!-- card styles -->
 
-		<link rel="stylesheet" href="resources/css/social.css" type="text/css">
+		<link class="link-stylesheet" rel="stylesheet" href="resources/css/social.css" type="text/css">
 
 	</head>
 
-	<body style="--width-card: ${width_card}px; --height-card: ${height_card}px; --color-background: ${color_background}; --color-text: ${color_text}; --color-heading: ${color_heading}; --opacity-backdrop: ${opacity_backdrop}">
+	<body class="page-body" style="--width-card: ${width_card}px; --height-card: ${height_card}px; --color-background: ${color_background}; --color-text: ${color_text}; --color-heading: ${color_heading}; --opacity-backdrop: ${opacity_backdrop}">
 
 ${text_backdrop}		<!-- title and subtitle -->
 
 		<div class="head">
-			<h1>${title_card}</h1>
-			<p>${subtitle_card}</p>
+			<h1 class="card-title">${title_card}</h1>
+			<p class="card-subtitle">${subtitle_card}</p>
 		</div>
 
 		<!-- logo -->
@@ -305,8 +305,8 @@ ${text_backdrop}		<!-- title and subtitle -->
 		<!-- tagline and domain -->
 
 		<div class="foot">
-			<h2>${tagline_card}</h2>
-			<p>${domain_card}</p>
+			<h2 class="card-tagline">${tagline_card}</h2>
+			<p class="card-domain">${domain_card}</p>
 		</div>
 
 	</body>

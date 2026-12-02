@@ -1,6 +1,6 @@
 <!-- scripts -->
 
-<script src="/resources/javascript/contact.js" type="text/javascript"></script>
+<script class="script-contact" src="/resources/javascript/contact.js" type="text/javascript"></script>
 
 <!-- contact modal -->
 
@@ -16,7 +16,7 @@
 
 			<label class="close" for="modal-contact"></label>
 
-			<form action="https://api.web3forms.com/submit" method="POST" id="form">
+			<form class="modal-form" action="https://api.web3forms.com/submit" method="POST" id="form">
 
 				<div class="section text-bold">
 
@@ -24,51 +24,51 @@
 
 				</div>
 
-				<input type="hidden" name="access_key" value="e6aeb229-ef10-41ea-8f45-bfdfa840d83d"/>
+				<input class="modal-field" type="hidden" name="access_key" value="e6aeb229-ef10-41ea-8f45-bfdfa840d83d"/>
 
-				<input type="hidden" name="subject" value="MechaBlocks - Inquiry"/>
+				<input class="modal-field" type="hidden" name="subject" value="MechaBlocks - Inquiry"/>
 
-				<input type="hidden" name="redirect" value="https://mechablocks.com"/>
+				<input class="modal-field" type="hidden" name="redirect" value="https://mechablocks.com"/>
 
-				<input type="checkbox" name="botcheck" id="" style="display:none;"/>
+				<input class="modal-trap" type="checkbox" name="botcheck" id="" style="display:none;"/>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="model-id" id="model-id" placeholder="MODEL ID" class="input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="model-name" id="model-name" placeholder="MODEL NAME" class="input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="first name" id="first-name" placeholder="FIRST NAME" required class="input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="last name" id="last-name" placeholder="LAST NAME" required class="input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="email" name="e-mail address" id="email" placeholder="ADDRESS@DOMAIN.COM" required class="input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="phone number" id="phone" placeholder="+1 (234) 567-8901" required class="input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<textarea rows="10" name="message" id="message" placeholder="MESSAGE" required class="message"></textarea>
 
@@ -80,7 +80,7 @@
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<button type="submit" class="submit text-bold">
 

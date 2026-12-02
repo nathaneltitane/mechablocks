@@ -110,7 +110,7 @@
 
 /* selections control image - keeps its size while the label sets the width */
 
-#selections .control img {
+.selection-image {
 	width: 120px;
 }
 

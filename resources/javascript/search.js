@@ -10,7 +10,11 @@ $( document ).ready ( function ( ) {
 
 	var clear = $( '#search-clear' );
 
-	var measure = document.createElement ( 'canvas' ).getContext ( '2d' );
+	var measure_canvas = document.createElement ( 'canvas' );
+
+	measure_canvas.className = 'search-measure';
+
+	var measure = measure_canvas.getContext ( '2d' );
 
 	var models = $( '.model' );
 

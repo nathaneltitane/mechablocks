@@ -57,7 +57,7 @@ function footer_init ( ) {
 	function assets_version ( container ) {
 
 		var asset_list = container.querySelectorAll (
-			'img[src], object[data], source[src], video[poster]'
+			'.footer-asset[src], .footer-asset[data], .footer-asset[poster]'
 		) ;
 
 		for ( var i = 0 ; i < asset_list.length ; i ++ ) {
@@ -151,6 +151,8 @@ function footer_init ( ) {
 		.then ( function ( content ) {
 
 			var template = document.createElement ( 'template' ) ;
+
+			template.className = 'footer-template' ;
 
 			template.innerHTML = content.trim ( ) ;
 
@@ -350,7 +352,7 @@ function footer_init ( ) {
 	function assets_bind ( footer ) {
 
 		var asset_list = footer.querySelectorAll (
-			'img, object, source, video'
+			'.footer-asset'
 		) ;
 
 		for ( var i = 0 ; i < asset_list.length ; i ++ ) {

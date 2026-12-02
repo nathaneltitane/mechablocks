@@ -16,7 +16,7 @@ $( document ).ready ( function ( ) {
 
     var ids = ids.join ( ', ' );
 
-    if ( $( 'body' ).height() < 1000 ) {
+    if ( $( '.page-body' ).height() < 1000 ) {
 
         $( ids ).removeClass ( 'modes-show' );
 

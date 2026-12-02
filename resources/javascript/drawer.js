@@ -101,7 +101,7 @@ $( document ).ready ( function ( ) {
 
 		var card = stack.find ( '.card' ).eq ( index );
 
-		var label = $( '<div>' ).text ( card.data ( 'title' ) ).html ( ) + ' </br> ' + card.data ( 'pieces' ) + ' PIECES';
+		var label = $( '<div class="drawer-escape">' ).text ( card.data ( 'title' ) ).html ( ) + ' <br class="model-break"> ' + card.data ( 'pieces' ) + ' PIECES';
 
 		stack.find ( '.card, .segment, .chip' ).removeClass ( 'active' );
 

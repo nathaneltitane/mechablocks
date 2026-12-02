@@ -267,7 +267,7 @@ schema_itemlist_write () {
 
 	cat > "${file_schema}" << SCHEMA-BEGIN
 
-		<script type="application/ld+json">
+		<script class="script-structured" type="application/ld+json">
 
 		{
 			"@context": "https://schema.org",

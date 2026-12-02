@@ -22,7 +22,7 @@
 
 /* footing links above the canvas */
 
-.footing a {
+.footing-link {
 	color: #000000ff;
 	font-weight: bold;
 
@@ -31,7 +31,7 @@
 
 /* footing link hover */
 
-.footing a:hover {
+.footing-link:hover {
 	color: #666666ff;
 }
 

@@ -1,6 +1,12 @@
 /* fluid images */
 
-img {
+:where(
+	.model-image,
+	.card-image,
+	.product-image,
+	.selection-image,
+	.menu-image
+) {
 	height: auto;
 	width: 100%;
 }

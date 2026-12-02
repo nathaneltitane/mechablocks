@@ -156,11 +156,11 @@ frobulator.fwd "Writing..."
 cat << MODEL-DRAWER-HEADER -> "${directory_modules}"/drawer.html
 <!-- scripts -->
 
-<script src="/resources/javascript/drawer.js" type="text/javascript"></script>
+<script class="script-drawer" src="/resources/javascript/drawer.js" type="text/javascript"></script>
 
-<script src="/resources/javascript/year.js" type="text/javascript"></script>
+<script class="script-year" src="/resources/javascript/year.js" type="text/javascript"></script>
 
-<script src="/resources/javascript/search.js" type="text/javascript"></script>
+<script class="script-search" src="/resources/javascript/search.js" type="text/javascript"></script>
 
 <!-- drawer -->
 
@@ -172,7 +172,7 @@ cat << MODEL-DRAWER-HEADER -> "${directory_modules}"/drawer.html
 
 		<div class="section studworx">
 
-			<a class="container" href="https://studworx.app">
+			<a class="container drawer-link" href="https://studworx.app">
 
 				<div class="flex flex-row flex-middle section">
 
@@ -182,15 +182,15 @@ cat << MODEL-DRAWER-HEADER -> "${directory_modules}"/drawer.html
 
 					</div>
 
-					<div class="flex-cell text-right text-extra-large">
+					<div class="flex-cell text-right text-extra-large studworx-text">
 
-						<span class="text-bold">// STUDWORX //</span></br>
+						<span class="text-bold">// STUDWORX //</span><br class="studworx-break">
 
-						EVERY MODEL HERE IS BUILT WITH STUDWORX,</br>
+						EVERY MODEL HERE IS BUILT WITH STUDWORX,<br class="studworx-break">
 
-						THE FREE LDRAW / LEGO® MODEL BUILDER.</br>
+						THE FREE LDRAW / LEGO® MODEL BUILDER.<br class="studworx-break">
 
-						BUILD. DESIGN. CREATE. - YOUR MOC IS NEXT!</br>
+						BUILD. DESIGN. CREATE. - YOUR MOC IS NEXT!<br class="studworx-break">
 
 					</div>
 
@@ -518,9 +518,9 @@ do
 
 content_cards+="$(cat << MODEL-DRAWER-CARD
 
-							<a class="card${state_active}" href="/${directory_mode}" data-title="${title_card}" data-pieces="${count_pieces_mode}">
+							<a class="card${state_active} drawer-link" href="/${directory_mode}" data-title="${title_card}" data-pieces="${count_pieces_mode}">
 
-								<img src="/${directory_mode}/renders/thumbnail/thumbnail.png?version=${version_mode}" alt="${title_mode} LEGO® MOC - ${text_category}"/>
+								<img class="card-image" src="/${directory_mode}/renders/thumbnail/thumbnail.png?version=${version_mode}" alt="${title_mode} LEGO® MOC - ${text_category}"/>
 
 							</a>
 MODEL-DRAWER-CARD
@@ -534,7 +534,7 @@ MODEL-DRAWER-SEGMENT
 
 content_chips+="$(cat << MODEL-DRAWER-CHIP
 
-							<a class="chip${state_active}" href="/${directory_mode}">${label_mode}</a>
+							<a class="chip${state_active} drawer-link" href="/${directory_mode}">${label_mode}</a>
 MODEL-DRAWER-CHIP
 )"$'\n'
 
@@ -564,11 +564,11 @@ MODEL-DRAWER-STACK
 				unset text_modes
 
 content_link="$(cat << MODEL-DRAWER-LINK
-					<a class="flex flex-column flex-middle" href="/${directory_model}">
+					<a class="flex flex-column flex-middle drawer-link model-link" href="/${directory_model}">
 
-						<div class="flex-cell">
+						<div class="flex-cell model-thumbnail">
 
-							<img src="/${directory_thumbnail}/thumbnail.png?version=${version_thumbnail}" alt="${text_title} LEGO® MOC - ${text_category}"/>
+							<img class="model-image" src="/${directory_thumbnail}/thumbnail.png?version=${version_thumbnail}" alt="${text_title} LEGO® MOC - ${text_category}"/>
 
 						</div>
 
@@ -593,7 +593,7 @@ cat << MODEL-DRAWER-CONTENT ->> "${directory_modules}"/drawer.html
 
 						<div class="flex-cell label text-right">
 
-							${title_model} </br> ${count_pieces} PIECES
+							${title_model} <br class="model-break"> ${count_pieces} PIECES
 
 						</div>
 
@@ -631,31 +631,31 @@ cat << MODEL-DRAWER-FOOTER ->> "${directory_modules}"/drawer.html
 
 				<div class="flex-cell text-bold text-center">
 
-					// NOTICE //</br>
+					// NOTICE //<br class="notice-break">
 
-					</br>
+					<br class="notice-break">
 
 				</div>
 
 				<div class="flex-cell text-center">
 
-					INSTRUCTIONS ARE MADE AVAILABLE PROGRESSIVELY:</br>
+					INSTRUCTIONS ARE MADE AVAILABLE PROGRESSIVELY:<br class="notice-break">
 
-					</br>
+					<br class="notice-break">
 
-					PURCHASING AN INSTRUCTION SET PRIORITIZES AVAILABILITY FOR THAT MODEL!</br>
+					PURCHASING AN INSTRUCTION SET PRIORITIZES AVAILABILITY FOR THAT MODEL!<br class="notice-break">
 
-					</br>
+					<br class="notice-break">
 
-					 YOU CAN <label for="modal-contact" class="modal-item contact cursor-pointer text-bold">// CONTACT //</label> US REGARDING ANY SPECIFIC MODEL, ANYTIME!</br>
+					 YOU CAN <label for="modal-contact" class="modal-item contact cursor-pointer text-bold">// CONTACT //</label> US REGARDING ANY SPECIFIC MODEL, ANYTIME!<br class="notice-break">
 
-					 </br>
+					 <br class="notice-break">
 
 				</div>
 
 				<div class="flex-cell text-bold text-center">
 
-					THANK YOU FOR YOUR SUPPORT!</br>
+					THANK YOU FOR YOUR SUPPORT!<br class="notice-break">
 
 				</div>
 
@@ -671,35 +671,35 @@ cat << MODEL-DRAWER-FOOTER ->> "${directory_modules}"/drawer.html
 
 				<div class="flex-cell text-bold text-center">
 
-					// DISCLAIMER //</br>
+					// DISCLAIMER //<br class="disclaimer-break">
 
-					</br>
+					<br class="disclaimer-break">
 
 				</div>
 
 				<div class="flex-cell text-bold text-center">
 
-					LEGO® IS A TRADEMARK OF THE LEGO® GROUP OF COMPANIES</br>
+					LEGO® IS A TRADEMARK OF THE LEGO® GROUP OF COMPANIES<br class="disclaimer-break">
 
-					WHICH DOES NOT SPONSOR, AUTHORIZE OR ENDORSE THIS PROJECT</br>
+					WHICH DOES NOT SPONSOR, AUTHORIZE OR ENDORSE THIS PROJECT<br class="disclaimer-break">
 
-					NOR THE PRODUCTS MADE AVAILABLE ON THIS WEBSITE.</br>
+					NOR THE PRODUCTS MADE AVAILABLE ON THIS WEBSITE.<br class="disclaimer-break">
 
-					</br>
+					<br class="disclaimer-break">
 
 				</div>
 
 				<div class="flex-cell text-center">
 
-					WHILE EVERY EFFORT IS MADE TO ENSURE ACCURACY,</br>
+					WHILE EVERY EFFORT IS MADE TO ENSURE ACCURACY,<br class="disclaimer-break">
 
-					SPECIFIC LEGO® ELEMENTS MAY VARY IN COLOR OR AVAILABILITY.</br>
+					SPECIFIC LEGO® ELEMENTS MAY VARY IN COLOR OR AVAILABILITY.<br class="disclaimer-break">
 
-					</br>
+					<br class="disclaimer-break">
 
 					 <div class="flex-cell text-bold text-center">
 
-						// THE FINAL BUILD COLORS MAY DIFFER FROM THE INSTRUCTIONS PROVIDED! //</br>
+						// THE FINAL BUILD COLORS MAY DIFFER FROM THE INSTRUCTIONS PROVIDED! //<br class="disclaimer-break">
 
 					</div>
 
@@ -719,9 +719,9 @@ cat << MODEL-DRAWER-FOOTER ->> "${directory_modules}"/drawer.html
 
 					<div class="flex flex-column flex-center flex-middle">
 
-						<a class="flex" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L">
+						<a class="flex avatar-link" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L">
 
-							<div class="avatar avatar-64"></div>
+							<div class="avatar avatar-64 avatar-image"></div>
 
 						</a>
 
@@ -731,8 +731,8 @@ cat << MODEL-DRAWER-FOOTER ->> "${directory_modules}"/drawer.html
 
 						<div class="flex-cell text-center">
 
-							<div>Version // ${date_version}</div>
-							<div><text id="year"></text> - <a href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a href="https://github.com/nathaneltitane/mechablocks/issues">Submit bug reports or feature requests</a></div>
+							<div class="authorship-paragraph">Version // ${date_version}</div>
+							<div class="authorship-paragraph"><text id="year" class="authorship-year"></text> - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/mechablocks/issues">Submit bug reports or feature requests</a></div>
 
 						</div>
 

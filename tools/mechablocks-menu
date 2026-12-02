@@ -150,7 +150,7 @@ frobulator.fwd "Writing..."
 # page header
 
 cat << 'MODELS-MENU-HEADER' -> "${directory_modules}/"menu.html
-		<script>
+		<script class="script-anchors">
 
 			// anchors module loads
 
@@ -259,9 +259,9 @@ cat << MODEL-CONTAINER ->> "${directory_modules}/"menu.html
 
 		<div class='flex-cell'>
 
-			<a href="${directory_model}">
+			<a class="menu-link" href="${directory_model}">
 
-				<img src="/${directory_thumbnail}/thumbnail.png?version=${version_thumbnail}"/>
+				<img class="menu-image" src="/${directory_thumbnail}/thumbnail.png?version=${version_thumbnail}"/>
 
 			</a>
 
@@ -285,7 +285,7 @@ cat << MODEL-TITLE ->> "${directory_modules}/"menu.html
 
 		</div>
 
-		<a class="container" href="${directory_model}/">
+		<a class="container menu-link" href="${directory_model}/">
 
 			<div class="flex flex-row flex-middle">
 
@@ -324,7 +324,7 @@ cat << MODEL-TITLE ->> "${directory_modules}/"menu.html
 
 		</div>
 
-		<a class="container" href="${directory_model}/">
+		<a class="container menu-link" href="${directory_model}/">
 
 			<div class="flex flex-row flex-middle">
 

@@ -6,7 +6,7 @@
 
 /* page body */
 
-body {
+.page-body {
 	background: #00000000;
 	color: #666666 !important;
 	margin: 0px 0px 0px 0px;

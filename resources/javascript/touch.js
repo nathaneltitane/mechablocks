@@ -4,7 +4,7 @@ document.addEventListener ( 'DOMContentLoaded', function ( ) {
 
 	const wrapper = document.getElementById ( 'paypal-button-icon' )
 
-	const link = wrapper.querySelector ( 'a' )
+	const link = wrapper.querySelector ( '.footer-link' )
 
 	var previewVisible = false
 
