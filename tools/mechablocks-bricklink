@@ -446,7 +446,7 @@ cat << SPLASH-PAGE > "${file_splash}"
 		<td class="table-cell" bgcolor="#ffffff" style="background-color: #ffffff; padding: 10px 10px 10px 10px;">
 			<font class="splash-text" face="${font_mono}" color="#666666" style="font-size: 18px; font-weight: bold; letter-spacing: 2px;">WELCOME TO THE STORE</font>
 			<br class="splash-break"><br class="splash-break">
-			<font class="splash-text" face="${font_mono}" color="#666666" style="font-size: 16px; line-height: 1.7;">This is the parts store behind <a class="splash-link" href="${url_site}" target="_blank" style="color: #666666; text-decoration: none;"><b class="splash-strong">MechaBlocks</b></a>: custom LEGO&reg; mecha MOCs, designed and rendered with open source tools (StudWorx, L&sup2;CU, LeoCAD and Blender) and inspired by anime, science fiction and video games.<br class="splash-break"><br class="splash-break">Every model on the site comes with an interactive 3D viewer, a parts list and building instructions - preview a build there, then pick up its pieces here.</font>
+			<font class="splash-text" face="${font_mono}" color="#666666" style="font-size: 16px; line-height: 1.7;">This is the parts store behind <a class="splash-link" href="${url_site}" target="_blank" style="color: #666666; text-decoration: none;"><b class="splash-strong">MechaBlocks</b></a>: custom LEGO&reg; mecha MOCs, designed and rendered with open source tools (StudWorx and L&sup2;CU) and inspired by anime, science fiction and video games.<br class="splash-break"><br class="splash-break">Every model on the site comes with an interactive 3D viewer, a parts list and building instructions - preview a build there, then pick up its pieces here.</font>
 		</td>
 	</tr>
 
