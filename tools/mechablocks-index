@@ -81,7 +81,7 @@ version="2026-10-04"
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -119,7 +119,7 @@ marker_schema_begin='<!-- schema-itemlist-begin -->'
 
 marker_schema_end='<!-- schema-itemlist-end -->'
 
-# folders kept out of the sitemap
+# directories kept out of the sitemap
 
 list_directories_excluded=(
 	'./.git/'
@@ -131,7 +131,7 @@ list_directories_excluded=(
 	'./resources/'
 )
 
-# folders listed in the schema
+# directories listed in the schema
 
 list_directories_schema=(
 	'./models/'
@@ -155,7 +155,7 @@ list_urls_schema=()
 
 directory_excluded_check () {
 
-	# use to test an excluded folder
+	# use to test an excluded directory
 
 	path_file="${1}"
 
@@ -173,7 +173,7 @@ directory_excluded_check () {
 
 schema_included_check () {
 
-	# use to test a schema folder
+	# use to test a schema directory
 
 	path_file="${1}"
 
@@ -202,7 +202,7 @@ url_prepare () {
 	path_url="${path_url%index.html}"
 	path_url="${path_url%/}"
 
-	# site root or folder url
+	# site root or directory url
 
 	if [ "${path_url}" = "." ] ||
 	   [ "${path_url}" = ""  ]
@@ -470,7 +470,7 @@ list_files_index=$(find . -type f -name 'index.html' | sort)
 
 for path_file in ${list_files_index}
 do
-	# skip excluded folders
+	# skip excluded directories
 
 	directory_excluded_check "${path_file}"
 

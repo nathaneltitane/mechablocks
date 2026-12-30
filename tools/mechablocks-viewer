@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -136,7 +136,7 @@ directory_root="${directory_script%/*}"
 
 cd -- "${directory_root}" || exit 1
 
-# models and helper folders
+# models and helper directories
 
 directory_models="${directory_root}"/models
 directory_minifigures="${directory_root}"/resources/minifigures
@@ -184,7 +184,7 @@ do
 
 		name_model="${file_model%.*}"
 
-		# model folder
+		# model directory
 
 		directory_model="${path_model%/*/*}"
 
@@ -194,7 +194,7 @@ do
 
 		title_collection=$(cat "${path_model%/*/*/*}"/title)
 
-		# render folders
+		# render directories
 
 		directory_export="${directory_model}"/exports
 
@@ -5501,7 +5501,7 @@ then
 
 		for option_model in ${list_options_model[@]}
 		do
-			# option folder from the model name
+			# option directory from the model name
 
 			directory_option=${directory_model}
 
@@ -5635,7 +5635,7 @@ then
 
 		for mode_model in ${list_modes_model[@]}
 		do
-			# mode folder from the model name
+			# mode directory from the model name
 
 			directory_mode=${directory_model}
 

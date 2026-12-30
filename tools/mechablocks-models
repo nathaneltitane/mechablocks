@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -155,7 +155,7 @@ directory_javascript_server="${directory_server}"/resources/javascript
 
 frobulator.inf "Synchronizing entries" "[ models ]"
 
-# site models folder
+# site models directory
 
 if [[ ! -d "${directory_models_server}" ]]
 then

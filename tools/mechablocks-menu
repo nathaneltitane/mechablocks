@@ -126,13 +126,13 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
 directory_root="${directory_script%/*}"
 
-# models and output folders
+# models and output directories
 
 directory_models="${directory_root}"/models
 directory_modules="${directory_root}"/resources/modules
@@ -199,11 +199,11 @@ do
 
 		name_model="${file_model%.*}"
 
-		# model folder
+		# model directory
 
 		directory_model="${path_model%/*/*}"
 
-		# render folders
+		# render directories
 
 		directory_render="${directory_model}"/renders
 

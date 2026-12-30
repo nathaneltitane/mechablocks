@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -138,7 +138,7 @@ directory_root="${directory_script%/*}"
 
 # requirements ─────────────────────────────────────────────────────────────────
 
-# given or default models folder
+# given or default models directory
 
 if [[ -z "${directory}" ]]
 then

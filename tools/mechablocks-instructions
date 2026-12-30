@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -164,7 +164,7 @@ instructions () {
 
 # requirements ─────────────────────────────────────────────────────────────────
 
-# given or default models folder
+# given or default models directory
 
 if [[ -z "${directory}" ]]
 then
@@ -183,7 +183,7 @@ list_options_instructions=(
 	samples
 )
 
-# every folder and type
+# every directory and type
 
 for directory in ${list[@]}
 do

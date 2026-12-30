@@ -212,17 +212,17 @@ frobulator.clear
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
 directory_root="${directory_script%/*}"
 
-# models folder for the tools
+# models directory for the tools
 
 export directory="${directory}"
 
-# tools folder
+# tools directory
 
 directory_tools="${directory_script}"
 

@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
@@ -165,7 +165,7 @@ synchronize () {
 
 # background ───────────────────────────────────────────────────────────────────
 
-# site images folder
+# site images directory
 
 frobulator.directory "${directory_server}" resources/images
 
@@ -209,7 +209,7 @@ do
 
 		for path_image in "${list_paths_image[@]}"
 		do
-			# model folder
+			# model directory
 
 			directory_model="${path_image%/*/*/*}"
 
@@ -221,7 +221,7 @@ do
 
 				number_image=$(printf "%03d" "${count_images}")
 
-				# image folder
+				# image directory
 
 				directory_image="${path_image%/*}"
 

@@ -126,13 +126,13 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# script and site folders
+# script and site directories
 
 frobulator.locate
 
 directory_root="${directory_script%/*}"
 
-# output folder and files
+# output directory and files
 
 directory_server="${directory_root}"
 path_social="resources/social"
@@ -363,7 +363,7 @@ then
 	exit 1
 fi
 
-# output folder
+# output directory
 
 frobulator.directory "${directory_server}" "${path_social}"
 
